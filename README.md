@@ -105,7 +105,7 @@ See [DEMO.md](DEMO.md) for the Docker, Jenkins, and Kubernetes walkthrough.
 
 1. Clone the repository and navigate into the project directory:
    ```bash
-   git clone https://github.com/shabnam-111/notes-app.git
+   git clone https://github.com/Krishpunia22/notes-app.git
    cd notes-app
    ```
 
